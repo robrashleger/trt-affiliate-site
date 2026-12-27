@@ -1,0 +1,22 @@
+<svg role="img" aria-label="Alpha Labs" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><title>Alpha Labs</title><rect width="64" height="64" rx="14" fill="#0b0f17"/><g>
+      <path d="M 32.00 3.00 L 57.11 17.50 L 57.11 46.50 L 32.00 61.00 L 6.89 46.50 L 6.89 17.50 Z" fill="#111827" stroke="#d4af37" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 32.00 6.90 L 53.74 19.45 L 53.74 44.55 L 32.00 57.10 L 10.26 44.55 L 10.26 19.45 Z" fill="none" stroke="#d4af37" stroke-opacity="0.40" stroke-width="0.7" stroke-linejoin="round"/>
+      <path d="
+          M 19.6 48.0
+          L 29.4 17.0
+          L 34.6 17.0
+          L 44.4 48.0
+          L 38.7 48.0
+          L 36.55 40.6
+          L 32.0 35.3
+          L 27.45 40.6
+          L 25.3 48.0
+          Z
+          M 28.9 36.9
+          L 32.0 33.3
+          L 35.1 36.9
+          L 32.0 30.9
+          Z
+        " fill="#f0c95c" fill-rule="evenodd"/>
+      
+    </g></svg>
