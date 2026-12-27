@@ -321,6 +321,12 @@ footer p {
 }
 
 @media (max-width: 420px) {
+  nav ul {
+    gap: 0.5rem 0.7rem;
+    font-size: 0.86rem;
+    flex-wrap: nowrap;
+  }
+
   .logo img {
     width: 176px;
     height: auto;
@@ -403,5 +409,274 @@ nav ul a[aria-current="page"] {
 @media (max-width: 768px) {
   .clinic-detail {
     padding: 1.8rem 0 2.4rem;
+  }
+}
+
+/* Guides */
+.guides {
+  padding: 4rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.guides h2 {
+  text-align: center;
+  margin-bottom: 0.6rem;
+  font-size: 2rem;
+  color: #f8f4ea;
+  letter-spacing: -0.01em;
+}
+
+.section-lead {
+  text-align: center;
+  color: var(--muted);
+  max-width: 640px;
+  margin: 0 auto 2rem;
+}
+
+.guide-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.guide-card h3 a {
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+
+.guide-card h3 a:hover,
+.guide-card h3 a:focus-visible {
+  color: #f8e7a8;
+  text-decoration: underline;
+}
+
+.guide-more {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: var(--gold-bright);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.guide-more:hover,
+.guide-more:focus-visible {
+  color: #f8e7a8;
+  text-decoration: underline;
+}
+
+.guide-callout-wrap {
+  padding: 2.2rem 0 0;
+}
+
+.guide-callout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.2rem 2rem;
+  flex-wrap: wrap;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 1.3rem 1.6rem;
+}
+
+.guide-callout h2 {
+  color: var(--gold-bright);
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.guide-callout p {
+  color: var(--muted);
+}
+
+.guide-callout-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.guide-callout-links a,
+.guide-content a,
+.guide-sibling a {
+  color: var(--gold-bright);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(240, 201, 92, 0.45);
+}
+
+.guide-callout-links a:hover,
+.guide-callout-links a:focus-visible,
+.guide-content a:hover,
+.guide-content a:focus-visible,
+.guide-sibling a:hover,
+.guide-sibling a:focus-visible {
+  color: #f8e7a8;
+  border-bottom-color: var(--gold-bright);
+}
+
+.guide-detail {
+  padding: 2.2rem 0 3.2rem;
+}
+
+.guide-switcher {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  max-width: none;
+  padding: 0;
+  margin: 0 0 1.4rem;
+}
+
+.guide-switcher a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-elev);
+  color: #f6f1e4;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.guide-switcher a:hover,
+.guide-switcher a:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.guide-switcher a[aria-current="page"] {
+  background: linear-gradient(180deg, #f0c95c 0%, #d4af37 100%);
+  border-color: #f0c95c;
+  color: #0b0f17;
+}
+
+.guide-content {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.guide-content p,
+.guide-content li {
+  color: var(--muted);
+}
+
+.guide-content strong {
+  color: #f6f1e4;
+}
+
+.guide-intro {
+  font-size: 1.05rem;
+}
+
+.guide-note {
+  margin: 1.3rem 0 0.4rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--danger-bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.guide-note p {
+  color: #e6dcc4;
+}
+
+.guide-item {
+  margin-top: 1.7rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.16);
+}
+
+.guide-item h2 {
+  color: var(--gold-bright);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.guide-item p + p {
+  margin-top: 0.6rem;
+}
+
+.guide-factors {
+  list-style: none;
+  counter-reset: factor;
+}
+
+.guide-factors .guide-item {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.guide-factors .guide-item::before {
+  counter-increment: factor;
+  content: counter(factor);
+  position: absolute;
+  left: 0;
+  top: 1.25rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  color: var(--gold-bright);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.guide-sibling {
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.16);
+}
+
+.guide-cta {
+  max-width: 860px;
+  margin: 2rem auto 0;
+  text-align: center;
+  padding: 2rem 1.4rem;
+  background: #111827;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.guide-cta h2 {
+  color: #f8f4ea;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.guide-cta p {
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .guides {
+    padding: 2.6rem 0;
+  }
+
+  .guide-detail {
+    padding: 1.6rem 0 2.4rem;
+  }
+
+  .guide-callout {
+    padding: 1.1rem 1.2rem;
+  }
+
+  .guide-factors .guide-item {
+    padding-left: 2.6rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .guide-switcher a {
+    padding: 0.45rem 0.8rem;
+    font-size: 0.88rem;
   }
 }
