@@ -334,3 +334,74 @@ footer p {
     padding: 0.8rem 1.2rem;
   }
 }
+
+nav ul a[aria-current="page"] {
+  color: var(--gold-bright);
+}
+
+.clinic-card h2 a.clinic-name-link {
+  color: var(--gold-bright);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(240, 201, 92, 0.45);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.clinic-card h2 a.clinic-name-link:hover,
+.clinic-card h2 a.clinic-name-link:focus-visible {
+  color: #f8e7a8;
+  border-bottom-color: var(--gold-bright);
+}
+
+.clinic-detail {
+  padding: 2.4rem 0 3.2rem;
+}
+
+.back-link-wrap {
+  margin-bottom: 1.2rem;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--gold-bright);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  color: #f8e7a8;
+  text-decoration: underline;
+}
+
+.clinic-profile h2 {
+  color: var(--gold-bright);
+  margin: 1.5rem 0 0.55rem;
+  font-size: 1.25rem;
+}
+
+.clinic-profile h2:first-child {
+  margin-top: 0;
+}
+
+.clinic-profile ul {
+  margin: 0 0 0.4rem 1.2rem;
+}
+
+.clinic-profile li,
+.clinic-profile p {
+  color: var(--muted);
+}
+
+.clinic-profile li {
+  margin-bottom: 0.4rem;
+}
+
+.clinic-actions {
+  margin-top: 1.6rem;
+}
+
+@media (max-width: 768px) {
+  .clinic-detail {
+    padding: 1.8rem 0 2.4rem;
+  }
+}
