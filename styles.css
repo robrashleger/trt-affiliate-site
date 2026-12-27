@@ -1154,3 +1154,197 @@ nav ul a[aria-current="page"] {
     text-align: center;
   }
 }
+
+/* ---------- Compliance, disclosures & trust ---------- */
+.compliance-banner {
+  background: #100e0a;
+  border-bottom: 1px solid var(--line);
+  padding: 1.1rem 0;
+}
+
+.compliance-box {
+  background: var(--danger-bg);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 0.95rem 1.25rem 1rem;
+}
+
+.compliance-title {
+  color: var(--gold-bright);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.compliance-box ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem 1.4rem;
+}
+
+.compliance-box li {
+  color: #e6dcc4;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  padding-left: 0.85rem;
+  position: relative;
+}
+
+.compliance-box li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.38rem;
+  height: 0.38rem;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.compliance-box strong,
+.clinic-disclaimer strong,
+.footer-disclosure strong {
+  color: #f8f4ea;
+}
+
+.affiliate-note {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #cfc6b3;
+}
+
+.hero .affiliate-note,
+.cta-section .affiliate-note {
+  margin: 0.9rem auto 0;
+  max-width: 560px;
+}
+
+.clinic-actions + .affiliate-note {
+  margin-top: 0.7rem;
+}
+
+.clinic-disclaimer {
+  background: #16130c;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.3rem;
+  color: #e6dcc4;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.trust-section {
+  padding: 3.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.trust-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 2rem 2.1rem;
+}
+
+.trust-card h2 {
+  color: #f8f4ea;
+  font-size: 1.7rem;
+  margin-bottom: 1.3rem;
+  letter-spacing: -0.01em;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem 1.8rem;
+}
+
+.trust-grid h3 {
+  color: var(--gold-bright);
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.trust-grid p {
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+.trust-detail {
+  padding-top: 0;
+}
+
+.trust-detail h2 {
+  color: var(--gold-bright);
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.trust-detail h3 {
+  color: #f8f4ea;
+  font-size: 1.08rem;
+  margin: 1.2rem 0 0.3rem;
+}
+
+.about-links {
+  margin-top: 1.4rem;
+}
+
+.about-links a,
+footer a {
+  color: var(--gold-bright);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-links a {
+  border-bottom: 1px solid rgba(240, 201, 92, 0.45);
+}
+
+.about-links a:hover,
+.about-links a:focus-visible,
+footer a:hover,
+footer a:focus-visible {
+  color: #f8e7a8;
+  text-decoration: underline;
+}
+
+.footer-disclosure {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 860px) {
+  .compliance-box ul {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .trust-section {
+    padding: 2.4rem 0;
+  }
+
+  .trust-card {
+    padding: 1.4rem 1.25rem;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-card h2 {
+    font-size: 1.45rem;
+  }
+}
