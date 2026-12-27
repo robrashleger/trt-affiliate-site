@@ -69,8 +69,9 @@ nav {
 
 .logo img {
   display: block;
-  width: 214px;
-  height: 45px;
+  width: 234px;
+  height: auto;
+  aspect-ratio: 333 / 64;
 }
 
 nav ul {
@@ -292,8 +293,8 @@ footer p {
   }
 
   .logo img {
-    width: 176px;
-    height: 37px;
+    width: 192px;
+    height: auto;
   }
 
   nav {
@@ -321,8 +322,8 @@ footer p {
 
 @media (max-width: 420px) {
   .logo img {
-    width: 164px;
-    height: 34px;
+    width: 176px;
+    height: auto;
   }
 
   .hero h1 {
