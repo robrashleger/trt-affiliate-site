@@ -434,7 +434,7 @@ nav ul a[aria-current="page"] {
 }
 
 .guide-grid {
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .guide-card h3 a {
@@ -678,5 +678,148 @@ nav ul a[aria-current="page"] {
   .guide-switcher a {
     padding: 0.45rem 0.8rem;
     font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .guide-grid {
+    grid-template-columns: 1fr;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+}
+
+.guide-sibling .sibling-sep,
+.guide-cta-links .sibling-sep {
+  color: var(--muted);
+  margin: 0 0.35rem;
+}
+
+.guide-cta .guide-cta-links {
+  margin: 1.1rem 0 0;
+  font-size: 0.95rem;
+}
+
+.guide-cta-links a {
+  color: var(--gold-bright);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(240, 201, 92, 0.45);
+}
+
+.guide-cta-links a:hover,
+.guide-cta-links a:focus-visible {
+  color: #f8e7a8;
+  border-bottom-color: var(--gold-bright);
+}
+
+.process-steps {
+  margin-top: 0.2rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.marker-table-wrap {
+  margin-top: 1.1rem;
+  max-width: 100%;
+}
+
+.marker-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.marker-table th,
+.marker-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.75rem 0.8rem;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+}
+
+.marker-table thead th {
+  color: var(--gold-bright);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-elev);
+}
+
+.marker-table td {
+  color: var(--muted);
+}
+
+.marker-table .marker-name {
+  color: #f6f1e4;
+  font-weight: 700;
+  width: 22%;
+}
+
+.marker-table td:last-child {
+  width: 28%;
+}
+
+.marker-tracker {
+  margin-top: 1.1rem;
+}
+
+@media (max-width: 720px) {
+  .marker-table,
+  .marker-table tbody,
+  .marker-table tr,
+  .marker-table th,
+  .marker-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .marker-table thead {
+    display: none;
+  }
+
+  .marker-table tr {
+    margin-bottom: 0.9rem;
+    padding: 0.55rem 0.2rem 0.65rem;
+    background: var(--bg-elev);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  .marker-table th,
+  .marker-table td,
+  .marker-table .marker-name,
+  .marker-table td:last-child {
+    width: 100%;
+    border-bottom: none;
+    padding: 0.3rem 0.85rem;
+  }
+
+  .marker-table .marker-name {
+    color: var(--gold-bright);
+    font-size: 1.05rem;
+    padding-bottom: 0.15rem;
+  }
+
+  .marker-table td::before {
+    content: attr(data-label);
+    display: block;
+    color: #e6dcc4;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 0.1rem;
   }
 }
