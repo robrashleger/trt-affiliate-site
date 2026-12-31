@@ -449,3 +449,81 @@ body.labs-page .cta-section > .container > p:not(.affiliate-note) { color: var(-
 @media (max-width: 340px) {
   header nav ul { font-size: 0.82rem; gap: 0.25rem; }
 }
+
+/* Insights layout restored in the current forest-green and bronze theme */
+.insights { padding: 2.6rem 0 3.6rem; }
+.clinic-disclaimer { background: var(--danger-bg); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 10px; padding: 0.9rem 1.15rem; margin-bottom: 1.3rem; color: #E6DCC4; font-size: 0.93rem; line-height: 1.55; }
+.insights-disclaimer { max-width: 920px; margin: 0 auto 1.6rem; }
+.insights-jump { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; max-width: none; padding: 0; margin: 0 0 2.2rem; }
+.insights-jump a { display: inline-block; padding: 0.5rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-elev); color: var(--ink); font-size: 0.95rem; font-weight: 600; text-decoration: none; }
+.insights-jump a:hover, .insights-jump a:focus-visible { border-color: var(--gold); color: var(--gold-bright); }
+.insights-group { scroll-margin-top: 10rem; }
+.insights-group + .insights-group { margin-top: 2.8rem; }
+.insights-group-head { border-left: 3px solid var(--gold); padding-left: 0.95rem; margin-bottom: 1.2rem; }
+.insights-group-head h2 { color: #F8F6F0; font-size: 1.55rem; margin-bottom: 0.2rem; }
+.insights-group-head p { color: var(--muted); font-size: 0.97rem; }
+.insights-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.insight-card { display: flex; flex-direction: column; min-width: 0; padding: 1.5rem 1.5rem 1.4rem; border-top: 3px solid var(--gold); }
+.insight-tag { align-self: flex-start; display: inline-block; margin-bottom: 0.75rem; padding: 0.18rem 0.65rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(176, 141, 87, 0.12); color: var(--gold-bright); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.insight-card h3 { font-size: 1.15rem; line-height: 1.35; }
+.insight-card p { flex: 1 1 auto; font-size: 0.96rem; }
+.insight-card .guide-more { align-self: flex-start; }
+@media (max-width: 900px) { .insights-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .insights-grid { grid-template-columns: minmax(0, 1fr); } .insights { padding: 2rem 0 2.6rem; } }
+
+/* Blog article */
+.article-page .page-header h1 { max-width: 850px; margin: 0 auto 1rem; font-size: 2.8rem; line-height: 1.15; letter-spacing: -0.02em; }
+.article-page .page-header p:not(.eyebrow) { max-width: 680px; margin: 0 auto; color: #E8E0D0; font-size: 1.1rem; }
+.article-page .page-header .article-meta { margin-top: 1rem; font-size: 0.9rem; color: var(--muted); }
+.article-page .guide-detail { padding: 3rem 0 2rem; }
+.article-page .article-content { max-width: 800px; margin: 0 auto; padding: 2.6rem 3rem; overflow-wrap: break-word; }
+.article-content p, .article-content li, .article-content td { color: var(--muted); font-size: 1.04rem; line-height: 1.75; }
+.article-content p { margin-bottom: 1.15rem; }
+.article-content .guide-intro { color: var(--ink); font-size: 1.12rem; }
+.article-content a { text-decoration: underline; text-underline-offset: 3px; }
+.article-content strong { color: var(--ink); }
+.article-content h2 { color: var(--gold-bright); font-size: 1.55rem; line-height: 1.25; margin: 2.2rem 0 0.9rem; }
+.article-content ul, .article-content ol { padding-left: 1.4rem; margin: 0 0 1.2rem; }
+.article-content li { margin-bottom: 0.5rem; }
+.article-content li::marker { color: var(--gold-bright); }
+.article-content .guide-note { background: var(--danger-bg); border-left: 4px solid var(--gold); border-radius: 8px; padding: 0.9rem 1.1rem; margin-bottom: 1.8rem; }
+.article-content .guide-note p { margin: 0; font-size: 0.92rem; line-height: 1.55; }
+.article-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 1.4rem 0 1.2rem; border: 1px solid var(--line); }
+.article-table th, .article-table td { padding: 0.75rem 0.9rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.article-table thead th { background: var(--bg-elev); color: var(--gold-bright); font-size: 0.92rem; }
+.article-table th:first-child { width: 34%; }
+.article-content .article-table tbody th { color: var(--ink); font-size: 0.95rem; line-height: 1.5; }
+.article-content .article-table td { font-size: 0.95rem; line-height: 1.5; }
+.article-table tr:last-child > * { border-bottom: none; }
+.article-cta { margin: 2.5rem 0; padding: 1.8rem; background: var(--bg-elev); border: 1px solid var(--gold); border-radius: 12px; }
+.article-content .article-cta h2 { margin-top: 0; }
+.article-content .article-cta .affiliate-note { font-size: 0.85rem; line-height: 1.5; color: var(--ink); }
+.article-cta-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.3rem; }
+.article-content .article-cta-actions a { text-align: center; }
+.article-content .article-sources { padding-top: 0.3rem; border-top: 1px solid var(--line); }
+.article-sources h2 { font-size: 1.3rem; }
+.article-content .article-sources li { font-size: 0.92rem; line-height: 1.6; margin-bottom: 0.7rem; }
+.article-content .guide-sibling { margin: 2rem 0 0; padding-top: 1.3rem; border-top: 1px solid var(--line); line-height: 2; }
+.article-page .disclaimer { padding: 0 0 3rem; }
+.article-page .disclaimer p { max-width: 800px; margin: 0 auto; color: var(--muted); font-size: 0.9rem; }
+.article-page .disclaimer strong { color: var(--ink); }
+@media (max-width: 600px) {
+  .article-page .page-header { padding: 2.3rem 0; }
+  .article-page .page-header h1 { font-size: 2rem; }
+  .article-page .page-header p:not(.eyebrow) { font-size: 1rem; }
+  .article-page .page-header .article-meta { font-size: 0.88rem; }
+  .article-page .guide-detail { padding: 1.5rem 0; }
+  .article-page .article-content { padding: 1.25rem 1.1rem; }
+  .article-content p, .article-content li { font-size: 1rem; }
+  .article-content .guide-intro { font-size: 1.04rem; }
+  .article-content h2 { font-size: 1.35rem; margin-top: 1.8rem; }
+  .article-table th, .article-table td { padding: 0.65rem 0.55rem; }
+  .article-table th:first-child { width: 38%; }
+  .article-content .article-table tbody th, .article-content .article-table td { font-size: 0.88rem; }
+  .article-cta { padding: 1.2rem 1rem; }
+  .article-cta-actions { flex-direction: column; }
+  .article-cta-actions .btn { padding: 0.8rem 1rem; }
+  .article-page .disclaimer { padding-bottom: 2rem; }
+}
+.article-page .page-header p.article-meta { margin-top: 1.1rem; }
+@media (min-width: 601px) { .article-page .page-header p.article-meta { font-size: 0.9rem; } }
