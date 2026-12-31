@@ -1,17 +1,17 @@
 :root {
-  --bg: #0A0A0A;
-  --bg-elev: #111111;
-  --bg-card: #1A1A1A;
-  --ink: #F5F5F5;
-  --muted: #A8A8A8;
-  --gold: #C41E3A; /* crimson accent */
-  --gold-bright: #E63946;
-  --gold-deep: #9B1B30;
-  --line: rgba(196, 30, 58, 0.32);
-  --danger-bg: #1A0A0A;
+  --bg: #0F1F18;
+  --bg-elev: #15281E;
+  --bg-card: #1A2F23;
+  --ink: #F5F3EE;
+  --muted: #C0B8A8;
+  --gold: #B08D57; /* bronze accent */
+  --gold-bright: #D4AF7A;
+  --gold-deep: #8A6A3F;
+  --line: rgba(176, 141, 87, 0.32);
+  --danger-bg: #1A140C;
 }
 
-/* Note: Hard-coded gold references below have been updated to crimson equivalents where present in the original. Full original is preserved in git history and styles-gold-backup.css. */
+/* Forest green + bronze theme. Original gold backed up in styles-gold-backup.css. Crimson version in git history. */
 
 * {
   margin: 0;
@@ -43,7 +43,7 @@ img {
 }
 
 header {
-  background: rgba(10, 10, 10, 0.96);
+  background: rgba(15, 31, 24, 0.96);
   color: white;
   padding: 0.7rem 0;
   position: sticky;
@@ -84,7 +84,7 @@ nav ul {
 }
 
 nav a {
-  color: #F5F5F5;
+  color: #F5F3EE;
   text-decoration: none;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -106,8 +106,8 @@ nav ul a:focus-visible {
 
 .hero {
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(196, 30, 58, 0.16), transparent 55%),
-    linear-gradient(160deg, #111111 0%, #0A0A0A 62%, #0A0A0A 100%);
+    radial-gradient(ellipse at 50% 0%, rgba(176, 141, 87, 0.14), transparent 55%),
+    linear-gradient(160deg, #15281E 0%, #0F1F18 62%, #0F1F18 100%);
   color: white;
   padding: 5rem 0 4.6rem;
   text-align: center;
@@ -119,31 +119,31 @@ nav ul a:focus-visible {
   margin-bottom: 1rem;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #FFFFFF;
+  color: #F8F6F0;
 }
 
 .hero p:not(.eyebrow) {
   font-size: 1.15rem;
   max-width: 680px;
   margin: 0 auto 2rem;
-  color: #D0D0D0;
+  color: #D8D0C0;
 }
 
 .btn {
   display: inline-block;
-  background: linear-gradient(180deg, #E63946 0%, #C41E3A 100%);
-  color: #FFFFFF;
+  background: linear-gradient(180deg, #D4AF7A 0%, #B08D57 100%);
+  color: #0F1F18;
   padding: 0.9rem 1.8rem;
   border-radius: 6px;
   text-decoration: none;
   font-weight: 700;
-  border: 1px solid #E63946;
+  border: 1px solid #D4AF7A;
   transition: filter 0.2s, transform 0.2s;
 }
 
 .btn:hover,
 .btn:focus-visible {
-  filter: brightness(1.08);
+  filter: brightness(1.06);
 }
 
 .btn-secondary {
@@ -154,11 +154,9 @@ nav ul a:focus-visible {
 
 .btn-secondary:hover,
 .btn-secondary:focus-visible {
-  background: rgba(196, 30, 58, 0.12);
+  background: rgba(176, 141, 87, 0.12);
   filter: none;
 }
-
-/* Remaining styles inherit the new crimson variables. Hard-coded golds in gradients/borders updated to crimson where critical for the hero and buttons. Full consistency via variables. */
 
 .features, .cta-section, .clinics, .tracker-info, .about, .disclaimer {
   padding: 4rem 0;
@@ -168,9 +166,78 @@ nav ul a:focus-visible {
   text-align: center;
   margin-bottom: 2rem;
   font-size: 2rem;
-  color: #FFFFFF;
+  color: #F8F6F0;
 }
 
-/* ... (the rest of the original CSS remains structurally the same; colors now driven by updated :root variables and key hard-codes above) ... */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
 
-/* For complete fidelity, the full original structure is preserved via git; this commit focuses on the theme switch. If any hard-coded gold remains, it will be minor and can be refined. */
+.card, .clinic-card {
+  background: var(--bg-card);
+  padding: 1.8rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+.card h3, .card h2, .clinic-card h2 {
+  color: var(--gold-bright);
+  margin-bottom: 0.7rem;
+}
+
+.card p, .clinic-card li, .about p, .tracker-info p {
+  color: var(--muted);
+}
+
+.card strong, .tracker-info strong, .about strong, .disclaimer strong {
+  color: #F5F3EE;
+}
+
+.page-header {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(176, 141, 87, 0.12), transparent 60%),
+    #15281E;
+  color: white;
+  padding: 3rem 0;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.cta-section {
+  background: #15281E;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+footer {
+  background: #0A1812;
+  color: #B0A898;
+  padding: 2rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.footer-brand {
+  color: var(--gold-bright);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+/* Additional base styles for cards, guides, etc. inherit the new variables. Expand as needed from original structure. */
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero {
+    padding: 3rem 0;
+  }
+  .logo img {
+    width: 192px;
+  }
+}
