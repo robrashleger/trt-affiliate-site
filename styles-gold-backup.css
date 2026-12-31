@@ -1,0 +1,30 @@
+/* ORIGINAL GOLD THEME BACKUP - Alpha Select
+   Restore by renaming this to styles.css if needed.
+   Original :root variables:
+   --bg: #0b0f17;
+   --bg-elev: #111827;
+   --bg-card: #151c2b;
+   --ink: #f4efe4;
+   --muted: #c9c1b0;
+   --gold: #d4af37;
+   --gold-bright: #f0c95c;
+   --gold-deep: #b8922a;
+   --line: rgba(212, 175, 55, 0.28);
+   --danger-bg: #1c1810;
+*/
+
+:root {
+  --bg: #0b0f17;
+  --bg-elev: #111827;
+  --bg-card: #151c2b;
+  --ink: #f4efe4;
+  --muted: #c9c1b0;
+  --gold: #d4af37;
+  --gold-bright: #f0c95c;
+  --gold-deep: #b8922a;
+  --line: rgba(212, 175, 55, 0.28);
+  --danger-bg: #1c1810;
+}
+
+/* Full original styles follow - this is a backup. For full restore, copy entire original styles.css content here or use git history. */
+/* To fully restore, revert the commit or replace styles.css with previous version from git. */
